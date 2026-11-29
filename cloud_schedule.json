@@ -1009,7 +1009,7 @@
     "slot_id": 45,
     "scheduled_slot_utc": "2026-11-29T01:30:00Z",
     "scheduled_slot_local": "2026-11-29 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "3a6779f6-2608-4743-9d0a-1fa2ec93e0d2",
     "filename": "45.mp4",
     "hook": "Did L Figure Out Light Was Kira Way Sooner Than We Thought?",
@@ -1022,9 +1022,11 @@
       "#DetectiveL",
       "#AnimeShorts"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1_Uivo8r_fPVmJMiwNJHwZETeewTrFbkg"
+    "instagram_code": "DgUZfwAMF1Y",
+    "instagram_media_id": "4040966898667511128_14623944338",
+    "gdrive_file_id": "1_Uivo8r_fPVmJMiwNJHwZETeewTrFbkg",
+    "published_at_utc": "2026-11-29T08:27:46.450206+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgUZfwAMF1Y/"
   },
   {
     "slot_id": 46,
