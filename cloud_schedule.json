@@ -1055,7 +1055,7 @@
     "slot_id": 47,
     "scheduled_slot_utc": "2026-11-29T09:15:00Z",
     "scheduled_slot_local": "2026-11-29 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "dab415bb-55bb-4ba7-9673-8c95cfb7ec96",
     "filename": "47.mp4",
     "hook": "Was Misa actually more dangerous than Light in Death Note?",
@@ -1068,9 +1068,11 @@
       "#Kira",
       "#Manwamafia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1gpndcs8KOAcdeaoENBth1SdUq8Vu9V2z"
+    "instagram_code": "DgUgpyxsgBI",
+    "instagram_media_id": "4040998375165919304_14623944338",
+    "gdrive_file_id": "1gpndcs8KOAcdeaoENBth1SdUq8Vu9V2z",
+    "published_at_utc": "2026-11-29T09:30:20.581861+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgUgpyxsgBI/"
   },
   {
     "slot_id": 48,
