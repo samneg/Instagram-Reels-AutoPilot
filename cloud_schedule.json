@@ -1032,7 +1032,7 @@
     "slot_id": 46,
     "scheduled_slot_utc": "2026-11-29T06:15:00Z",
     "scheduled_slot_local": "2026-11-29 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "6fca423e-29fc-4c7a-8563-7189980a9d9c",
     "filename": "46.mp4",
     "hook": "The Darkest Curse of the Death Note Nobody Talks About.",
@@ -1045,9 +1045,11 @@
       "#Anime",
       "#ManwaMafia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "10i1TdkF2TSk0VNpDTPHKrgyCTVxLB_TM"
+    "instagram_code": "DgUdoevMWvB",
+    "instagram_media_id": "4040985090790091713_14623944338",
+    "gdrive_file_id": "10i1TdkF2TSk0VNpDTPHKrgyCTVxLB_TM",
+    "published_at_utc": "2026-11-29T09:04:00.129206+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgUdoevMWvB/"
   },
   {
     "slot_id": 47,
