@@ -1101,7 +1101,7 @@
     "slot_id": 49,
     "scheduled_slot_utc": "2026-11-30T06:15:00Z",
     "scheduled_slot_local": "2026-11-30 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "a7d99e26-1524-4d41-a007-0fbbbef5a207",
     "filename": "49.mp4",
     "hook": "How Obito Went From Goofy Kid to Villain.",
@@ -1114,9 +1114,11 @@
       "#Kakashi",
       "#AnimeEdits"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1Bq-hzskogwamhdeALh_AOqXg3xU94d3-"
+    "instagram_code": "DgXKcgssHKK",
+    "instagram_media_id": "4041745130308268682_14623944338",
+    "gdrive_file_id": "1Bq-hzskogwamhdeALh_AOqXg3xU94d3-",
+    "published_at_utc": "2026-11-30T10:13:54.433484+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgXKcgssHKK/"
   },
   {
     "slot_id": 50,
