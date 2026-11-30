@@ -1124,7 +1124,7 @@
     "slot_id": 50,
     "scheduled_slot_utc": "2026-11-30T09:15:00Z",
     "scheduled_slot_local": "2026-11-30 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "f473d403-8e5a-4adb-acc2-07c3ec940cc8",
     "filename": "50.mp4",
     "hook": "Why Naruto Never Needed the Akatsuki.",
@@ -1137,9 +1137,11 @@
       "#NarutoShippuden",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1js5IPIprtStLDGniFGjp9mRfJtee-iYv"
+    "instagram_code": "DgXNYJ3M318",
+    "instagram_media_id": "4041758025050193276_14623944338",
+    "gdrive_file_id": "1js5IPIprtStLDGniFGjp9mRfJtee-iYv",
+    "published_at_utc": "2026-11-30T10:39:09.441029+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgXNYJ3M318/"
   },
   {
     "slot_id": 51,
