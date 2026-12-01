@@ -1193,7 +1193,7 @@
     "slot_id": 53,
     "scheduled_slot_utc": "2026-12-01T09:15:00Z",
     "scheduled_slot_local": "2026-12-01 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "3d4d0554-8062-4719-847a-7076853da881",
     "filename": "53.mp4",
     "hook": "Did Ryuk Actually Want Light to Become God?",
@@ -1206,9 +1206,11 @@
       "#AnimeTheories",
       "#Manga"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1fnumqB1x5mkYMl3DnfCiOAgkniNKgDed"
+    "instagram_code": "DgalhHHswVD",
+    "instagram_media_id": "4042708618627450179_14623944338",
+    "gdrive_file_id": "1fnumqB1x5mkYMl3DnfCiOAgkniNKgDed",
+    "published_at_utc": "2026-12-01T18:08:14.840787+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgalhHHswVD/"
   },
   {
     "slot_id": 54,
