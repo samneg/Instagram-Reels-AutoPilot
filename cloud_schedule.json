@@ -1147,7 +1147,7 @@
     "slot_id": 51,
     "scheduled_slot_utc": "2026-12-01T01:30:00Z",
     "scheduled_slot_local": "2026-12-01 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "45c3bef2-4af6-4a20-8053-2c01f8a9f7db",
     "filename": "51.mp4",
     "hook": "Why Did Powerful Villages Team Up to Destroy This One Tiny Clan?",
@@ -1160,9 +1160,11 @@
       "#Naruto",
       "#Manwamafya"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1V81klDpNXINaepwrs2XnEeg14vD4Txjp"
+    "instagram_code": "DgZtH2IMKtu",
+    "instagram_media_id": "4042460591790533486_14623944338",
+    "gdrive_file_id": "1V81klDpNXINaepwrs2XnEeg14vD4Txjp",
+    "published_at_utc": "2026-12-01T09:55:30.177327+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgZtH2IMKtu/"
   },
   {
     "slot_id": 52,
