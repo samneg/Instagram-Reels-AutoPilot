@@ -1170,7 +1170,7 @@
     "slot_id": 52,
     "scheduled_slot_utc": "2026-12-01T06:15:00Z",
     "scheduled_slot_local": "2026-12-01 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "78149cf6-66e2-41d1-9f33-491741d26b9a",
     "filename": "52.mp4",
     "hook": "What If Minato Survived the Nine-Tails Attack?",
@@ -1183,9 +1183,11 @@
       "#NarutoUzumaki",
       "#Manwamafia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "17jF0AfKNBRMrX2zwuMc7Cp98cnmSLwPe"
+    "instagram_code": "DgajIiysV7c",
+    "instagram_media_id": "4042698134259850972_14623944338",
+    "gdrive_file_id": "17jF0AfKNBRMrX2zwuMc7Cp98cnmSLwPe",
+    "published_at_utc": "2026-12-01T17:47:28.612489+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgajIiysV7c/"
   },
   {
     "slot_id": 53,
