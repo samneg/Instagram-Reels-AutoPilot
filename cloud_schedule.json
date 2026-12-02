@@ -1216,7 +1216,7 @@
     "slot_id": 54,
     "scheduled_slot_utc": "2026-12-02T01:30:00Z",
     "scheduled_slot_local": "2026-12-02 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "9278dfd7-37d0-4ad0-ab60-178e14dfe662",
     "filename": "54.mp4",
     "hook": "Why Itachi Uchiha Was Actually More Dangerous Than Madara.",
@@ -1229,9 +1229,11 @@
       "#Uchiha",
       "#Anime"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1ZJGIJ-0stA-Lblv5vXIH9HF9WOw5m7GY"
+    "instagram_code": "DgbdGnCsCD8",
+    "instagram_media_id": "4042953088081862908_14623944338",
+    "gdrive_file_id": "1ZJGIJ-0stA-Lblv5vXIH9HF9WOw5m7GY",
+    "published_at_utc": "2026-12-02T02:13:35.751386+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgbdGnCsCD8/"
   },
   {
     "slot_id": 55,
