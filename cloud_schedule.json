@@ -1239,7 +1239,7 @@
     "slot_id": 55,
     "scheduled_slot_utc": "2026-12-02T06:15:00Z",
     "scheduled_slot_local": "2026-12-02 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "8a32a4ee-0141-48b9-ad08-e2edcfdd9faa",
     "filename": "55.mp4",
     "hook": "Was Yuji Actually Engineered To Be Sukuna's Ultimate Counter?",
@@ -1252,9 +1252,11 @@
       "#AnimeTheories",
       "#JJK"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "12g8H_YWRDDYrFOo1_x6kEgPFPSoxZ4dd"
+    "instagram_code": "Dgb95k4s-Bj",
+    "instagram_media_id": "4043097327948521571_14623944338",
+    "gdrive_file_id": "12g8H_YWRDDYrFOo1_x6kEgPFPSoxZ4dd",
+    "published_at_utc": "2026-12-02T07:00:06.560659+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgb95k4s-Bj/"
   },
   {
     "slot_id": 56,
