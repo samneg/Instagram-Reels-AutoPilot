@@ -1285,7 +1285,7 @@
     "slot_id": 57,
     "scheduled_slot_utc": "2026-12-03T01:30:00Z",
     "scheduled_slot_local": "2026-12-03 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "317a3a47-e842-4f2e-bc9c-2c72fb970a60",
     "filename": "57.mp4",
     "hook": "Was Madara actually right about the world?",
@@ -1298,9 +1298,11 @@
       "#AnimeTheory",
       "#VillainOrHero"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1Bn5PdomGS-3cVyxHTbYlTWY1sW0JKaDb"
+    "instagram_code": "DgejeVvs-zs",
+    "instagram_media_id": "4043825531986373868_14623944338",
+    "gdrive_file_id": "1Bn5PdomGS-3cVyxHTbYlTWY1sW0JKaDb",
+    "published_at_utc": "2026-12-03T07:07:25.658060+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgejeVvs-zs/"
   },
   {
     "slot_id": 58,
