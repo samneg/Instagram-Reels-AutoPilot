@@ -1377,7 +1377,7 @@
     "slot_id": 61,
     "scheduled_slot_utc": "2026-12-04T06:15:00Z",
     "scheduled_slot_local": "2026-12-04 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "d1d15ff6-b56e-483e-af5c-5b444a0ae210",
     "filename": "61.mp4",
     "hook": "What if Megumi Fushiguro was the strongest from the start?",
@@ -1390,9 +1390,11 @@
       "#JJK",
       "#Manga"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1gUyYO-3LJMj8vqkZGcfM2Pt8aRsvVkSY"
+    "instagram_code": "DghIbTqsLc7",
+    "instagram_media_id": "4044551001270695739_14623944338",
+    "gdrive_file_id": "1gUyYO-3LJMj8vqkZGcfM2Pt8aRsvVkSY",
+    "published_at_utc": "2026-12-04T07:08:18.802825+00:00",
+    "reel_url": "https://www.instagram.com/reel/DghIbTqsLc7/"
   },
   {
     "slot_id": 62,
