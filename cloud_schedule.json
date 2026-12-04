@@ -1354,7 +1354,7 @@
     "slot_id": 60,
     "scheduled_slot_utc": "2026-12-04T01:30:00Z",
     "scheduled_slot_local": "2026-12-04 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "4e6f1e71-c6db-4e60-9729-a0884fed3679",
     "filename": "60.mp4",
     "hook": "Why Yuta Okotsu Is Stronger Than Satoru Gojo.",
@@ -1367,9 +1367,11 @@
       "#Anime",
       "#JJK"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1WbAftzl161heOCY4N1uStXq5AleCx1ZO"
+    "instagram_code": "DggnNzoMe5C",
+    "instagram_media_id": "4044404937981029954_14623944338",
+    "gdrive_file_id": "1WbAftzl161heOCY4N1uStXq5AleCx1ZO",
+    "published_at_utc": "2026-12-04T02:18:36.421225+00:00",
+    "reel_url": "https://www.instagram.com/reel/DggnNzoMe5C/"
   },
   {
     "slot_id": 61,
