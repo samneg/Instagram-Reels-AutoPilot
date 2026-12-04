@@ -1400,7 +1400,7 @@
     "slot_id": 62,
     "scheduled_slot_utc": "2026-12-04T09:15:00Z",
     "scheduled_slot_local": "2026-12-04 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "653b6208-881f-4800-a6b1-7dd0d027486d",
     "filename": "62.mp4",
     "hook": "Was Yuji Itadori actually engineered to be Sukuna's ultimate vessel?",
@@ -1413,9 +1413,11 @@
       "#AnimeTheories",
       "#JJK"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1VA9-iwkvJSlHr1D_BEp6CrUjzDSwIT5q"
+    "instagram_code": "Dgh81Y7sofx",
+    "instagram_media_id": "4044781492049709041_14623944338",
+    "gdrive_file_id": "1VA9-iwkvJSlHr1D_BEp6CrUjzDSwIT5q",
+    "published_at_utc": "2026-12-04T14:46:16.666495+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgh81Y7sofx/"
   },
   {
     "slot_id": 63,
