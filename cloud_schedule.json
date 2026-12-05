@@ -1423,7 +1423,7 @@
     "slot_id": 63,
     "scheduled_slot_utc": "2026-12-05T01:30:00Z",
     "scheduled_slot_local": "2026-12-05 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "9497e720-dff6-460d-841d-b3765db1f605",
     "filename": "63.mp4",
     "hook": "Is Yuji Itadori actually a human or an experiment?",
@@ -1436,9 +1436,11 @@
       "#Sukuna",
       "#Manwamafia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1SmppzFqOy3By0f_JGp-lD_qY6vXNz4SR"
+    "instagram_code": "DgjrVnoMqKH",
+    "instagram_media_id": "4045267491968164487_14623944338",
+    "gdrive_file_id": "1SmppzFqOy3By0f_JGp-lD_qY6vXNz4SR",
+    "published_at_utc": "2026-12-05T06:52:15.601725+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgjrVnoMqKH/"
   },
   {
     "slot_id": 64,
