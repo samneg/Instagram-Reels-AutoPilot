@@ -1469,7 +1469,7 @@
     "slot_id": 65,
     "scheduled_slot_utc": "2026-12-05T09:15:00Z",
     "scheduled_slot_local": "2026-12-05 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "bd1042c4-bb83-458b-bcae-c99dbc32bb16",
     "filename": "65.mp4",
     "hook": "Why Is There a Giant Straw Hat Hidden in the World's Most Secretive Place?",
@@ -1482,9 +1482,11 @@
       "#StrawHat",
       "#Manga"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1Z-U5eh9qWe765cst6_LSYg5NAtm-ihry"
+    "instagram_code": "Dgj_qXjsaGR",
+    "instagram_media_id": "4045356878751965585_14623944338",
+    "gdrive_file_id": "1Z-U5eh9qWe765cst6_LSYg5NAtm-ihry",
+    "published_at_utc": "2026-12-05T09:49:54.213464+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgj_qXjsaGR/"
   },
   {
     "slot_id": 66,
