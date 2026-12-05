@@ -1446,7 +1446,7 @@
     "slot_id": 64,
     "scheduled_slot_utc": "2026-12-05T06:15:00Z",
     "scheduled_slot_local": "2026-12-05 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "4ccdafb8-5e1a-4fe8-aa81-7838bee732af",
     "filename": "64.mp4",
     "hook": "Why Gojo Satoru HAD to Die in Jujutsu Kaisen.",
@@ -1459,9 +1459,11 @@
       "#AnimeAnalysis",
       "#Manga"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1EikFK_Sqh1MNKeozYRdM5LubIzjCJ1v-"
+    "instagram_code": "Dgj9cxcMOIR",
+    "instagram_media_id": "4045347148377678353_14623944338",
+    "gdrive_file_id": "1EikFK_Sqh1MNKeozYRdM5LubIzjCJ1v-",
+    "published_at_utc": "2026-12-05T09:30:06.778366+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgj9cxcMOIR/"
   },
   {
     "slot_id": 65,
