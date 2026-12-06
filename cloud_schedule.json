@@ -1492,7 +1492,7 @@
     "slot_id": 66,
     "scheduled_slot_utc": "2026-12-06T01:30:00Z",
     "scheduled_slot_local": "2026-12-06 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "b9f6425d-c1bd-41bd-b9a1-d8aa69a18c01",
     "filename": "66.mp4",
     "hook": "Did Sukuna Eat His Twin in the Womb?!",
@@ -1505,9 +1505,11 @@
       "#JJK",
       "#AnimeMysteries"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1DKrFYjDJlZRHBy3s_DoHAsT73lk56fH1"
+    "instagram_code": "Dgl7eiuskCs",
+    "instagram_media_id": "4045901423881371820_14623944338",
+    "gdrive_file_id": "1DKrFYjDJlZRHBy3s_DoHAsT73lk56fH1",
+    "published_at_utc": "2026-12-06T03:51:49.271572+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgl7eiuskCs/"
   },
   {
     "slot_id": 67,
