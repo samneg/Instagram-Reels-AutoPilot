@@ -1538,7 +1538,7 @@
     "slot_id": 68,
     "scheduled_slot_utc": "2026-12-06T09:15:00Z",
     "scheduled_slot_local": "2026-12-06 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "ca5622cf-685f-4d11-abdf-2caf524bbbb5",
     "filename": "68.mp4",
     "hook": "What if the deadliest weapon in Jujutsu Kaisen is having zero cursed energy?",
@@ -1551,9 +1551,11 @@
       "#AnimeTheory",
       "#AnimeReels"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1d9HqMyeby3OcchZgpkVPjOQzyJBtUz23"
+    "instagram_code": "DgmiRq1svGF",
+    "instagram_media_id": "4046072063049527685_14623944338",
+    "gdrive_file_id": "1d9HqMyeby3OcchZgpkVPjOQzyJBtUz23",
+    "published_at_utc": "2026-12-06T09:30:50.473128+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgmiRq1svGF/"
   },
   {
     "slot_id": 69,
