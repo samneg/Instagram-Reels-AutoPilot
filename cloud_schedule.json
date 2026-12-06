@@ -1515,7 +1515,7 @@
     "slot_id": 67,
     "scheduled_slot_utc": "2026-12-06T06:15:00Z",
     "scheduled_slot_local": "2026-12-06 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "7eba4f5f-294d-4d8b-9dbe-af44b0c2808a",
     "filename": "67.mp4",
     "hook": "Was Gojo Holding Back Against Sukuna?",
@@ -1528,9 +1528,11 @@
       "#AnimeTheory",
       "#Megumi"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "13h3E24sP_VBfD02QfbTfxqd3LB8S0fek"
+    "instagram_code": "DgmgB0yMJwV",
+    "instagram_media_id": "4046062178123422741_14623944338",
+    "gdrive_file_id": "13h3E24sP_VBfD02QfbTfxqd3LB8S0fek",
+    "published_at_utc": "2026-12-06T09:10:48.337969+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgmgB0yMJwV/"
   },
   {
     "slot_id": 68,
