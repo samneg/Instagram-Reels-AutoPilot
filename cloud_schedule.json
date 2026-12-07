@@ -1607,7 +1607,7 @@
     "slot_id": 71,
     "scheduled_slot_utc": "2026-12-07T09:15:00Z",
     "scheduled_slot_local": "2026-12-07 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "478b3ac3-73a8-4b88-8b6c-4b0ed538db0b",
     "filename": "71.mp4",
     "hook": "What if Sukuna's intense hatred for Yuji actually exposes his greatest fear?",
@@ -1620,9 +1620,11 @@
       "#YujiItadori",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1XzC4Js0ZcY2Rtcl4CdrV8ABTkDGhe1r_"
+    "instagram_code": "DgpOUezskdu",
+    "instagram_media_id": "4046828720289367918_14623944338",
+    "gdrive_file_id": "1XzC4Js0ZcY2Rtcl4CdrV8ABTkDGhe1r_",
+    "published_at_utc": "2026-12-07T10:34:11.767503+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgpOUezskdu/"
   },
   {
     "slot_id": 72,
