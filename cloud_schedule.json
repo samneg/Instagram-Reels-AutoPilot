@@ -1561,7 +1561,7 @@
     "slot_id": 69,
     "scheduled_slot_utc": "2026-12-07T01:30:00Z",
     "scheduled_slot_local": "2026-12-07 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "9f746993-f94c-41a6-a4d3-e9f21a7a5caa",
     "filename": "69.mp4",
     "hook": "What if Yuji Itadori's entire existence was engineered by Kenjaku for one terrifying purpose?",
@@ -1574,9 +1574,11 @@
       "#Kenjaku",
       "#JJKTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1iKefeXhVgKsOfZsbUIh-iW4KMHJxgfN7"
+    "instagram_code": "DgobZYGsc_r",
+    "instagram_media_id": "4046604756317229035_14623944338",
+    "gdrive_file_id": "1iKefeXhVgKsOfZsbUIh-iW4KMHJxgfN7",
+    "published_at_utc": "2026-12-07T03:09:13.511642+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgobZYGsc_r/"
   },
   {
     "slot_id": 70,
