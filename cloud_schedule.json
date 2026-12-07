@@ -1584,7 +1584,7 @@
     "slot_id": 70,
     "scheduled_slot_utc": "2026-12-07T06:15:00Z",
     "scheduled_slot_local": "2026-12-07 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "9931176f-1794-45b4-a8bc-14dea20486cf",
     "filename": "70.mp4",
     "hook": "What if Kenjaku's entire plan isn't about winning, but something much more terrifying?",
@@ -1597,9 +1597,11 @@
       "#AnimeTheory",
       "#AnimeEdits"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1o2uBxVIr_oCvFDbvT6aRv687WPZNI1TZ"
+    "instagram_code": "DgpL6tgsYM5",
+    "instagram_media_id": "4046818153277260601_14623944338",
+    "gdrive_file_id": "1o2uBxVIr_oCvFDbvT6aRv687WPZNI1TZ",
+    "published_at_utc": "2026-12-07T10:13:11.502535+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgpL6tgsYM5/"
   },
   {
     "slot_id": 71,
