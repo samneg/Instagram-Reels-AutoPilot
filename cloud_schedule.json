@@ -1630,7 +1630,7 @@
     "slot_id": 72,
     "scheduled_slot_utc": "2026-12-08T01:30:00Z",
     "scheduled_slot_local": "2026-12-08 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "cd38cba8-81ab-4923-a094-6e87f088b08b",
     "filename": "72.mp4",
     "hook": "What if Ichigo Kurosaki wasn't born to protect the world, but to become its ultimate foundation?",
@@ -1643,9 +1643,11 @@
       "#AnimeTheory",
       "#BleachThousandYearBloodWar"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1DJY7cU40iwYwzpn5ijQhZtSfg9jJYDL4"
+    "instagram_code": "DgrG8eUMG9-",
+    "instagram_media_id": "4047359234121166718_14623944338",
+    "gdrive_file_id": "1DJY7cU40iwYwzpn5ijQhZtSfg9jJYDL4",
+    "published_at_utc": "2026-12-08T04:08:13.884081+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgrG8eUMG9-/"
   },
   {
     "slot_id": 73,
