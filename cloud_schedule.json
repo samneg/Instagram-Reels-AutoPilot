@@ -1653,7 +1653,7 @@
     "slot_id": 73,
     "scheduled_slot_utc": "2026-12-08T06:15:00Z",
     "scheduled_slot_local": "2026-12-08 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "71ba6390-79bb-4ea0-8a84-fbcf6813f502",
     "filename": "73.mp4",
     "hook": "Why was Yhwach actually obsessed with Ichigo even though he possessed the Almighty?",
@@ -1666,9 +1666,11 @@
       "#IchigoKurosaki",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1l-X_WeFea0GXrAROtWzQjEEFkw-fPNQ9"
+    "instagram_code": "Dgr9nI7M9Or",
+    "instagram_media_id": "4047599660602479531_14623944338",
+    "gdrive_file_id": "1l-X_WeFea0GXrAROtWzQjEEFkw-fPNQ9",
+    "published_at_utc": "2026-12-08T12:05:54.852003+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgr9nI7M9Or/"
   },
   {
     "slot_id": 74,
