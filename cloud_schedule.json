@@ -1676,7 +1676,7 @@
     "slot_id": 74,
     "scheduled_slot_utc": "2026-12-08T09:15:00Z",
     "scheduled_slot_local": "2026-12-08 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "6356dc49-47b9-4daa-aafb-e3fb834dea5f",
     "filename": "74.mp4",
     "hook": "What if Sosuke Aizen actually planned his own defeat the entire time?",
@@ -1689,9 +1689,11 @@
       "#AnimeTheory",
       "#AnimeReels"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1d421ghhjnmrdcKORGqW5yeh9YbwGsxvm"
+    "instagram_code": "Dgr_8OzM2SB",
+    "instagram_media_id": "4047609906112717953_14623944338",
+    "gdrive_file_id": "1d421ghhjnmrdcKORGqW5yeh9YbwGsxvm",
+    "published_at_utc": "2026-12-08T12:26:15.463729+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgr_8OzM2SB/"
   },
   {
     "slot_id": 75,
