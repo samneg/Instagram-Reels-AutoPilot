@@ -1699,7 +1699,7 @@
     "slot_id": 75,
     "scheduled_slot_utc": "2026-12-09T01:30:00Z",
     "scheduled_slot_local": "2026-12-09 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "fd43f6c0-c40a-4e1c-8670-8fdb36e6d266",
     "filename": "75.mp4",
     "hook": "What if the original Gotei 13 were actually more terrifying than the enemies they fought?",
@@ -1712,9 +1712,11 @@
       "#SoulSociety",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1kv4aTY7tZYSHwJGR3M53rXMJt527T-gy"
+    "instagram_code": "DgtfuJxMrsm",
+    "instagram_media_id": "4048031151102802726_14623944338",
+    "gdrive_file_id": "1kv4aTY7tZYSHwJGR3M53rXMJt527T-gy",
+    "published_at_utc": "2026-12-09T02:23:09.904108+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgtfuJxMrsm/"
   },
   {
     "slot_id": 76,
