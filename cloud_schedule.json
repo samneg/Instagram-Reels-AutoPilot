@@ -1745,7 +1745,7 @@
     "slot_id": 77,
     "scheduled_slot_utc": "2026-12-09T09:15:00Z",
     "scheduled_slot_local": "2026-12-09 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "bb9555a5-291e-40c9-91d6-4dfca6c36cc0",
     "filename": "77.mp4",
     "hook": "What if the most powerful person in One Piece has secretly controlled the world for over 800 years?",
@@ -1758,9 +1758,11 @@
       "#VoidCentury",
       "#Lulusia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1weyNF_xWYqWcObcAhtS6YSV8lIMP2JF6"
+    "instagram_code": "DguteZJs0qH",
+    "instagram_media_id": "4048373115736246919_14623944338",
+    "gdrive_file_id": "1weyNF_xWYqWcObcAhtS6YSV8lIMP2JF6",
+    "published_at_utc": "2026-12-09T13:42:37.853349+00:00",
+    "reel_url": "https://www.instagram.com/reel/DguteZJs0qH/"
   },
   {
     "slot_id": 78,
