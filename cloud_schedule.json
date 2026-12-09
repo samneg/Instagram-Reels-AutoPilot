@@ -1722,7 +1722,7 @@
     "slot_id": 76,
     "scheduled_slot_utc": "2026-12-09T06:15:00Z",
     "scheduled_slot_local": "2026-12-09 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "456475b0-858e-4c13-ae4f-7b2bcc176770",
     "filename": "76.mp4",
     "hook": "What if Orochimaru's entire life wasn't about power, but an absolute terror of death?",
@@ -1735,9 +1735,11 @@
       "#AnimeEdits",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1t5nR5UI0G5dABaXNbjmMk7WKXcCTlZPE"
+    "instagram_code": "DguqFlyspEe",
+    "instagram_media_id": "4048358217182515486_14623944338",
+    "gdrive_file_id": "1t5nR5UI0G5dABaXNbjmMk7WKXcCTlZPE",
+    "published_at_utc": "2026-12-09T13:13:03.871769+00:00",
+    "reel_url": "https://www.instagram.com/reel/DguqFlyspEe/"
   },
   {
     "slot_id": 77,
