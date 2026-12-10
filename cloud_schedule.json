@@ -1791,7 +1791,7 @@
     "slot_id": 79,
     "scheduled_slot_utc": "2026-12-10T06:15:00Z",
     "scheduled_slot_local": "2026-12-10 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "6799adf6-e714-42c4-a2e8-2431d08d17a0",
     "filename": "79.mp4",
     "hook": "What happens when a sorcerer has zero cursed energy but becomes strong enough to terrify the entire Jujutsu world?",
@@ -1804,9 +1804,11 @@
       "#JJKTheory",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1iai3v7MpFDViTMSTBZKlTMKJ_ZwaHDgt"
+    "instagram_code": "Dgxf-JTsHjN",
+    "instagram_media_id": "4049158150026197197_14623944338",
+    "gdrive_file_id": "1iai3v7MpFDViTMSTBZKlTMKJ_ZwaHDgt",
+    "published_at_utc": "2026-12-10T15:42:24.984232+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgxf-JTsHjN/"
   },
   {
     "slot_id": 80,
