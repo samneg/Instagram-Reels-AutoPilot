@@ -1768,7 +1768,7 @@
     "slot_id": 78,
     "scheduled_slot_utc": "2026-12-10T01:30:00Z",
     "scheduled_slot_local": "2026-12-10 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "562806f8-dd99-49f0-a038-fd2c85930938",
     "filename": "78.mp4",
     "hook": "What if Hinata actually had the greatest potential of any Hyuga in history?",
@@ -1781,9 +1781,11 @@
       "#HyugaClan",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1T0GQrYwVt0vXI--TQIY9r536ND_T5w9k"
+    "instagram_code": "Dgwh6yVs2O9",
+    "instagram_media_id": "4048885240321762237_14623944338",
+    "gdrive_file_id": "1T0GQrYwVt0vXI--TQIY9r536ND_T5w9k",
+    "published_at_utc": "2026-12-10T06:41:15.413203+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgwh6yVs2O9/"
   },
   {
     "slot_id": 79,
