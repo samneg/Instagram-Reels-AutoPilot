@@ -1814,7 +1814,7 @@
     "slot_id": 80,
     "scheduled_slot_utc": "2026-12-10T09:15:00Z",
     "scheduled_slot_local": "2026-12-10 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "0469402f-0826-4c16-9ec3-fab75d046177",
     "filename": "80.mp4",
     "hook": "Why did Gol D. Roger start laughing when he finally found the One Piece?",
@@ -1827,9 +1827,11 @@
       "#VoidCentury",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1twg6VJ15Sc_b-j1HOG7p_t5V4lO9-C0C"
+    "instagram_code": "DgxiEs7sGqR",
+    "instagram_media_id": "4049167396688128657_14623944338",
+    "gdrive_file_id": "1twg6VJ15Sc_b-j1HOG7p_t5V4lO9-C0C",
+    "published_at_utc": "2026-12-10T16:00:45.356197+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgxiEs7sGqR/"
   },
   {
     "slot_id": 81,
