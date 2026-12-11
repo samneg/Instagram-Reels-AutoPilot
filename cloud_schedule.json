@@ -1837,7 +1837,7 @@
     "slot_id": 81,
     "scheduled_slot_utc": "2026-12-11T01:30:00Z",
     "scheduled_slot_local": "2026-12-11 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "0b50eee8-d2d1-4ae0-bd9e-b1d3d3219f7c",
     "filename": "81.mp4",
     "hook": "What if Kaguya wasn't actually an evil goddess, but a mother terrified of losing everything?",
@@ -1850,9 +1850,11 @@
       "#SageOfSixPaths",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1D8mYjQBa1YNiMSQqNNFOjilegiM4IMg-"
+    "instagram_code": "DgyrhoNs_R0",
+    "instagram_media_id": "4049490441881777268_14623944338",
+    "gdrive_file_id": "1D8mYjQBa1YNiMSQqNNFOjilegiM4IMg-",
+    "published_at_utc": "2026-12-11T02:42:32.842283+00:00",
+    "reel_url": "https://www.instagram.com/reel/DgyrhoNs_R0/"
   },
   {
     "slot_id": 82,
