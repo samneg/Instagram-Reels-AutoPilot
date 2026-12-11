@@ -1883,7 +1883,7 @@
     "slot_id": 83,
     "scheduled_slot_utc": "2026-12-11T09:15:00Z",
     "scheduled_slot_local": "2026-12-11 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "55a18693-2e42-46a2-8a2f-063d6c8e0d4b",
     "filename": "83.mp4",
     "hook": "What if Luffy never actually ate the Gum-Gum fruit?",
@@ -1896,9 +1896,11 @@
       "#Gear5",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1AD109yPe4SHreszBJvy1v7v2-D_XKWCa"
+    "instagram_code": "Dg0MtGIsXGd",
+    "instagram_media_id": "4049917840435802525_14623944338",
+    "gdrive_file_id": "1AD109yPe4SHreszBJvy1v7v2-D_XKWCa",
+    "published_at_utc": "2026-12-11T16:51:45.474251+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg0MtGIsXGd/"
   },
   {
     "slot_id": 84,
