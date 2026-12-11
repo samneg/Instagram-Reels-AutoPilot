@@ -1860,7 +1860,7 @@
     "slot_id": 82,
     "scheduled_slot_utc": "2026-12-11T06:15:00Z",
     "scheduled_slot_local": "2026-12-11 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "72994406-a73b-43a6-8d17-db7c1779cbe3",
     "filename": "82.mp4",
     "hook": "What if Itachi's true master plan wasn't protecting the village, but deliberately turning his own brother into a monster?",
@@ -1873,9 +1873,11 @@
       "#AnimeTheory",
       "#ItachiVsSasuke"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1woQZFlbT051O123n8jR4XIldXiB-NqH0"
+    "instagram_code": "Dgz7Ujws7wd",
+    "instagram_media_id": "4049841387467947037_14623944338",
+    "gdrive_file_id": "1woQZFlbT051O123n8jR4XIldXiB-NqH0",
+    "published_at_utc": "2026-12-11T14:19:48.810937+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dgz7Ujws7wd/"
   },
   {
     "slot_id": 83,
