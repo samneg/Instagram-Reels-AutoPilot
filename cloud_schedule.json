@@ -1906,7 +1906,7 @@
     "slot_id": 84,
     "scheduled_slot_utc": "2026-12-12T01:30:00Z",
     "scheduled_slot_local": "2026-12-12 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "71568dfd-8424-4330-b00b-3e05c1162b3c",
     "filename": "84.mp4",
     "hook": "What if the original Gotei 13 were actually more terrifying than the enemies they fought?",
@@ -1919,9 +1919,11 @@
       "#SoulSociety",
       "#BleachThousandYearBloodWar"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1HNrTc8XBNEBxYsxf49FW-CvyZ-LL36bk"
+    "instagram_code": "Dg1PVzOMYt-",
+    "instagram_media_id": "4050210908695268222_14623944338",
+    "gdrive_file_id": "1HNrTc8XBNEBxYsxf49FW-CvyZ-LL36bk",
+    "published_at_utc": "2026-12-12T02:33:59.687720+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg1PVzOMYt-/"
   },
   {
     "slot_id": 85,
