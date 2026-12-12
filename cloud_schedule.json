@@ -1929,7 +1929,7 @@
     "slot_id": 85,
     "scheduled_slot_utc": "2026-12-12T06:15:00Z",
     "scheduled_slot_local": "2026-12-12 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "8e30dc26-1ce2-4c46-af1a-4524d5fe07c6",
     "filename": "85.mp4",
     "hook": "Imagine fighting an opponent who doesn't throw a single punch, but puts you on trial and steals your powers instead!",
@@ -1942,9 +1942,11 @@
       "#Choso",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1iRXHFudGdioSSgjnQ2I6TWl5mkNkmEBw"
+    "instagram_code": "Dg1xUAwMy4V",
+    "instagram_media_id": "4050360319366868501_14623944338",
+    "gdrive_file_id": "1iRXHFudGdioSSgjnQ2I6TWl5mkNkmEBw",
+    "published_at_utc": "2026-12-12T07:30:52.622448+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg1xUAwMy4V/"
   },
   {
     "slot_id": 86,
