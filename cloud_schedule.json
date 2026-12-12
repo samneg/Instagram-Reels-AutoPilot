@@ -1952,7 +1952,7 @@
     "slot_id": 86,
     "scheduled_slot_utc": "2026-12-12T09:15:00Z",
     "scheduled_slot_local": "2026-12-12 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "2809615c-24c1-4006-8766-c063032c8c3a",
     "filename": "86.mp4",
     "hook": "What if the most dangerous person in Bleach isn't the strongest fighter, but the smartest man in Soul Society?",
@@ -1965,9 +1965,11 @@
       "#AnimeTheory",
       "#SoulSociety"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1rIQ72sZhD5wqrhTHxDYE1Y2q7C_goJR9"
+    "instagram_code": "Dg2qtB0sjuh",
+    "instagram_media_id": "4050612727154097057_14623944338",
+    "gdrive_file_id": "1rIQ72sZhD5wqrhTHxDYE1Y2q7C_goJR9",
+    "published_at_utc": "2026-12-12T15:52:22.825604+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg2qtB0sjuh/"
   },
   {
     "slot_id": 87,
