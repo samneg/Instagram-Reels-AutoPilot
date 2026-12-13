@@ -1975,7 +1975,7 @@
     "slot_id": 87,
     "scheduled_slot_utc": "2026-12-13T01:30:00Z",
     "scheduled_slot_local": "2026-12-13 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "26351bb6-37a8-4074-a871-09ff32a5740b",
     "filename": "87.mp4",
     "hook": "What if Eren Yeager was never truly free, but a prisoner of his own future memories?",
@@ -1988,9 +1988,11 @@
       "#AnimeTheory",
       "#AttackTitan"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1yyEW3svayXYtricui0K73EyqRU_V1z0p"
+    "instagram_code": "Dg44pevseZk",
+    "instagram_media_id": "4051237005935371876_14623944338",
+    "gdrive_file_id": "1yyEW3svayXYtricui0K73EyqRU_V1z0p",
+    "published_at_utc": "2026-12-13T12:32:44.228616+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg44pevseZk/"
   },
   {
     "slot_id": 88,
