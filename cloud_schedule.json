@@ -1998,7 +1998,7 @@
     "slot_id": 88,
     "scheduled_slot_utc": "2026-12-13T06:15:00Z",
     "scheduled_slot_local": "2026-12-13 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "3f263bda-9416-412a-ab37-64cb3d629155",
     "filename": "88.mp4",
     "hook": "What if Ace's true legacy was never about the flame flame fruit at all?",
@@ -2011,9 +2011,11 @@
       "#Sabo",
       "#Whitebeard"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1vQTQbbANehSMjRfIoB_1plLf9iWnZZJf"
+    "instagram_code": "Dg5H_djs-SI",
+    "instagram_media_id": "4051304487186588808_14623944338",
+    "gdrive_file_id": "1vQTQbbANehSMjRfIoB_1plLf9iWnZZJf",
+    "published_at_utc": "2026-12-13T14:46:46.352925+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg5H_djs-SI/"
   },
   {
     "slot_id": 89,
