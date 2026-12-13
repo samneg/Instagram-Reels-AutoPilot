@@ -2021,7 +2021,7 @@
     "slot_id": 89,
     "scheduled_slot_utc": "2026-12-13T09:15:00Z",
     "scheduled_slot_local": "2026-12-13 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "ad101404-40ca-4e3a-9449-ea70f5140bde",
     "filename": "89.mp4",
     "hook": "This is the only person in the world who genuinely terrifies Blackbeard.",
@@ -2034,9 +2034,11 @@
       "#AnimeTheory",
       "#OnePieceTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1uSUQYI89nIv8vhaCyOR35EmSriMafhwG"
+    "instagram_code": "Dg5J9tGMOi5",
+    "instagram_media_id": "4051313162525403321_14623944338",
+    "gdrive_file_id": "1uSUQYI89nIv8vhaCyOR35EmSriMafhwG",
+    "published_at_utc": "2026-12-13T15:04:27.855832+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg5J9tGMOi5/"
   },
   {
     "slot_id": 90,
