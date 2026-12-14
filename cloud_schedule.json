@@ -2044,7 +2044,7 @@
     "slot_id": 90,
     "scheduled_slot_utc": "2026-12-14T01:30:00Z",
     "scheduled_slot_local": "2026-12-14 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "cdfe322d-fa9c-42f5-88cd-5090271b4637",
     "filename": "90.mp4",
     "hook": "Did Imu just use the most dangerous ancient weapon in One Piece to destroy Lulushia?",
@@ -2057,9 +2057,11 @@
       "#Imu",
       "#Lulushia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1DeGQEO0W1kgSbPJjYLer6JSrJQeXD8vp"
+    "instagram_code": "Dg71YaxMTnV",
+    "instagram_media_id": "4052067064225020373_14623944338",
+    "gdrive_file_id": "1DeGQEO0W1kgSbPJjYLer6JSrJQeXD8vp",
+    "published_at_utc": "2026-12-14T16:01:52.345770+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg71YaxMTnV/"
   },
   {
     "slot_id": 91,
