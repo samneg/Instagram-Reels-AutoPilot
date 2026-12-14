@@ -2090,7 +2090,7 @@
     "slot_id": 92,
     "scheduled_slot_utc": "2026-12-14T09:15:00Z",
     "scheduled_slot_local": "2026-12-14 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "c3b9f3b8-0d87-4bc0-b916-6b975dddf921",
     "filename": "92.mp4",
     "hook": "What if the entire Death Note story happened simply because one Shinigami was bored?",
@@ -2103,9 +2103,11 @@
       "#LLawliet",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1lP0kSrRREerigXWkon_dI9EOHGW8EOD-"
+    "instagram_code": "Dg8fTLAsxup",
+    "instagram_media_id": "4052251421661404073_14623944338",
+    "gdrive_file_id": "1lP0kSrRREerigXWkon_dI9EOHGW8EOD-",
+    "published_at_utc": "2026-12-14T22:08:07.230958+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg8fTLAsxup/"
   },
   {
     "slot_id": 93,
