@@ -2067,7 +2067,7 @@
     "slot_id": 91,
     "scheduled_slot_utc": "2026-12-14T06:15:00Z",
     "scheduled_slot_local": "2026-12-14 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "36ad5e11-459d-435a-8690-72848212ce58",
     "filename": "91.mp4",
     "hook": "What if Monkey D. Dragon isn't the one who will lead the final revolution against the World Government?",
@@ -2080,9 +2080,11 @@
       "#MonkeyDDragon",
       "#Luffy"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1RsI7GeM0wykW3NY4inHNp-wm7exCb8z7"
+    "instagram_code": "Dg74BScsxaC",
+    "instagram_media_id": "4052078668882843266_14623944338",
+    "gdrive_file_id": "1RsI7GeM0wykW3NY4inHNp-wm7exCb8z7",
+    "published_at_utc": "2026-12-14T16:24:56.927255+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg74BScsxaC/"
   },
   {
     "slot_id": 92,
