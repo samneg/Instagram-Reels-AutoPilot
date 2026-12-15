@@ -2113,7 +2113,7 @@
     "slot_id": 93,
     "scheduled_slot_utc": "2026-12-15T01:30:00Z",
     "scheduled_slot_local": "2026-12-15 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "98224071-d57a-4f63-a67a-e218c48592ab",
     "filename": "93.mp4",
     "hook": "What if Kokushibo's entire existence as a demon wasn't about power, but a desperate cry for validation against his twin brother?",
@@ -2126,9 +2126,11 @@
       "#Nezuko",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1NIUKvihrGZpgB9y9aiitPeFNN8SMd1l8"
+    "instagram_code": "Dg89l7BMgI0",
+    "instagram_media_id": "4052384651555242548_14623944338",
+    "gdrive_file_id": "1NIUKvihrGZpgB9y9aiitPeFNN8SMd1l8",
+    "published_at_utc": "2026-12-15T02:32:49.885038+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg89l7BMgI0/"
   },
   {
     "slot_id": 94,
