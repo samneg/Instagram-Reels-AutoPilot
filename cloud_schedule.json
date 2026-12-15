@@ -2159,7 +2159,7 @@
     "slot_id": 95,
     "scheduled_slot_utc": "2026-12-15T09:15:00Z",
     "scheduled_slot_local": "2026-12-15 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "c943c6de-6603-46ea-93f1-46b40ff810ba",
     "filename": "95.mp4",
     "hook": "Did you know both versions of Zangetsu were secretly trying to protect Ichigo all along?",
@@ -2172,9 +2172,11 @@
       "#BleachThousandYearBloodWar",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "19GPTT1tH_DbOdNNSJa_gPewFm4A48QBP"
+    "instagram_code": "Dg-dwbGsZxI",
+    "instagram_media_id": "4052807585667062856_14623944338",
+    "gdrive_file_id": "19GPTT1tH_DbOdNNSJa_gPewFm4A48QBP",
+    "published_at_utc": "2026-12-15T16:32:41.597124+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg-dwbGsZxI/"
   },
   {
     "slot_id": 96,
