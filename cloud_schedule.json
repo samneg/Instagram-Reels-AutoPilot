@@ -2136,7 +2136,7 @@
     "slot_id": 94,
     "scheduled_slot_utc": "2026-12-15T06:15:00Z",
     "scheduled_slot_local": "2026-12-15 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "a58e731c-f76a-46ea-9a3d-e054226d1733",
     "filename": "94.mp4",
     "hook": "What if one man was so terrifyingly powerful that the strongest demon in history spent centuries running from him?",
@@ -2149,9 +2149,11 @@
       "#AnimeTheory",
       "#Muzan"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1bijJ0hxUG_cLFCQX1DUmTGdHRTcYNfit"
+    "instagram_code": "Dg9adaxMEiv",
+    "instagram_media_id": "4052511610519963823_14623944338",
+    "gdrive_file_id": "1bijJ0hxUG_cLFCQX1DUmTGdHRTcYNfit",
+    "published_at_utc": "2026-12-15T06:45:05.129224+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg9adaxMEiv/"
   },
   {
     "slot_id": 95,
