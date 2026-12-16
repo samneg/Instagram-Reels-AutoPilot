@@ -2205,7 +2205,7 @@
     "slot_id": 97,
     "scheduled_slot_utc": "2026-12-16T06:15:00Z",
     "scheduled_slot_local": "2026-12-16 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "473a8cbc-1886-4c49-9f4e-695cbd82bba2",
     "filename": "97.mp4",
     "hook": "Can Aaron's Founding Titan survive a direct hit from Naruto's Six Paths power?",
@@ -2218,9 +2218,11 @@
       "#NarutoUzumaki",
       "#AnimeBattles"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1ifp5T4KrRVx-ftZwN0r6T9BvZ-YZut-d"
+    "instagram_code": "DhAHcsXMby-",
+    "instagram_media_id": "4053272422738148542_14623944338",
+    "gdrive_file_id": "1ifp5T4KrRVx-ftZwN0r6T9BvZ-YZut-d",
+    "published_at_utc": "2026-12-16T07:56:11.879451+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhAHcsXMby-/"
   },
   {
     "slot_id": 98,
