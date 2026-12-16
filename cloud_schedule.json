@@ -2228,7 +2228,7 @@
     "slot_id": 98,
     "scheduled_slot_utc": "2026-12-16T09:15:00Z",
     "scheduled_slot_local": "2026-12-16 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "438a614f-cf64-4241-9335-16eea0ad7940",
     "filename": "98.mp4",
     "hook": "Can the ultimate strategist Ainz Ooal Gown actually defeat the nearly unkillable Rimuru Tempest in a direct fight?",
@@ -2241,9 +2241,11 @@
       "#OverlordAnime",
       "#ThatTimeIGotReincarnatedAsASlime"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "132epvGttNPnIS9aXvos_KjtOpUQadMoh"
+    "instagram_code": "DhAoPVyMzds",
+    "instagram_media_id": "4053416640676837228_14623944338",
+    "gdrive_file_id": "132epvGttNPnIS9aXvos_KjtOpUQadMoh",
+    "published_at_utc": "2026-12-16T12:42:46.424910+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhAoPVyMzds/"
   },
   {
     "slot_id": 99,
