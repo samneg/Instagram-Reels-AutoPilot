@@ -2182,7 +2182,7 @@
     "slot_id": 96,
     "scheduled_slot_utc": "2026-12-16T01:30:00Z",
     "scheduled_slot_local": "2026-12-16 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "4022b1ac-5cbc-490d-a92e-b1eecc299cc6",
     "filename": "96.mp4",
     "hook": "What would actually happen if Goku stopped playing around and finally fought like Vegeta?",
@@ -2195,9 +2195,11 @@
       "#DragonBallSuper",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "11J3bCBxwSDflAaHN5EUkzSYNP1HIyiFJ"
+    "instagram_code": "Dg_gityMyxl",
+    "instagram_media_id": "4053101312767896677_14623944338",
+    "gdrive_file_id": "11J3bCBxwSDflAaHN5EUkzSYNP1HIyiFJ",
+    "published_at_utc": "2026-12-16T02:16:41.790231+00:00",
+    "reel_url": "https://www.instagram.com/reel/Dg_gityMyxl/"
   },
   {
     "slot_id": 97,
