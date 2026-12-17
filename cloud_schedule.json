@@ -2251,7 +2251,7 @@
     "slot_id": 99,
     "scheduled_slot_utc": "2026-12-17T01:30:00Z",
     "scheduled_slot_local": "2026-12-17 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "a5c86da5-a817-4b1f-9f0f-fe7b1b7abfa2",
     "filename": "99.mp4",
     "hook": "Is Tanjiro actually the reincarnation of the strongest demon slayer in history?",
@@ -2264,9 +2264,11 @@
       "#AnimeTheory",
       "#KimetsuNoYaiba"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1DaFBxq0vGQDjAVT8s28zONl302Nbv2x3"
+    "instagram_code": "DhClqsZs2MA",
+    "instagram_media_id": "4053968276201628416_14623944338",
+    "gdrive_file_id": "1DaFBxq0vGQDjAVT8s28zONl302Nbv2x3",
+    "published_at_utc": "2026-12-17T06:58:45.297971+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhClqsZs2MA/"
   },
   {
     "slot_id": 100,
