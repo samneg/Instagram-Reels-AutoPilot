@@ -2297,7 +2297,7 @@
     "slot_id": 101,
     "scheduled_slot_utc": "2026-12-17T09:15:00Z",
     "scheduled_slot_local": "2026-12-17 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "002e8ad3-c445-457b-9afb-d36f66094683",
     "filename": "101.mp4",
     "hook": "What if Saitama didn't get strong because he trained, but he lost his emotions because of it?",
@@ -2310,9 +2310,11 @@
       "#AnimeEdits",
       "#AnimeReels"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1ieYTDeH3FYFUAeQawgz3emkDkE3Ov8oB"
+    "instagram_code": "DhDOmZIMtNF",
+    "instagram_media_id": "4054148300535944005_14623944338",
+    "gdrive_file_id": "1ieYTDeH3FYFUAeQawgz3emkDkE3Ov8oB",
+    "published_at_utc": "2026-12-17T12:56:55.445274+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhDOmZIMtNF/"
   },
   {
     "slot_id": 102,
