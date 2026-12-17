@@ -2274,7 +2274,7 @@
     "slot_id": 100,
     "scheduled_slot_utc": "2026-12-17T06:15:00Z",
     "scheduled_slot_local": "2026-12-17 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "033153e5-b1d5-4eb2-8b1b-21b87af449a5",
     "filename": "100.mp4",
     "hook": "Okabe's superpower isn't time travel, it's the curse of remembering every single heartbreak.",
@@ -2287,9 +2287,11 @@
       "#AnimeTheory",
       "#AnimeEdits"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1dxDFoMv9nxmXC7nq7rPB2caPjHyGor3H"
+    "instagram_code": "DhCpm0MMzA6",
+    "instagram_media_id": "4053985601873195066_14623944338",
+    "gdrive_file_id": "1dxDFoMv9nxmXC7nq7rPB2caPjHyGor3H",
+    "published_at_utc": "2026-12-17T07:33:11.796288+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhCpm0MMzA6/"
   },
   {
     "slot_id": 101,
