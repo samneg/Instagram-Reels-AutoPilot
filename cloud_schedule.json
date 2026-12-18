@@ -2366,7 +2366,7 @@
     "slot_id": 104,
     "scheduled_slot_utc": "2026-12-18T09:15:00Z",
     "scheduled_slot_local": "2026-12-18 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "27933e0d-d679-4cba-8451-665c33b4207d",
     "filename": "104.mp4",
     "hook": "What if the bathhouse in Spirited Away is actually a spirit world afterlife?",
@@ -2379,9 +2379,11 @@
       "#AnimeDarkTheory",
       "#HayaoMiyazaki"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1A2PM6EE-f0vVhCMtIdE4k-Z5d_okm0Ul"
+    "instagram_code": "DhFmK9Esoin",
+    "instagram_media_id": "4054814918056249511_14623944338",
+    "gdrive_file_id": "1A2PM6EE-f0vVhCMtIdE4k-Z5d_okm0Ul",
+    "published_at_utc": "2026-12-18T11:01:19.497064+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhFmK9Esoin/"
   },
   {
     "slot_id": 105,
