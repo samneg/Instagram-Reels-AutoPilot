@@ -2343,7 +2343,7 @@
     "slot_id": 103,
     "scheduled_slot_utc": "2026-12-18T06:15:00Z",
     "scheduled_slot_local": "2026-12-18 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "a21e4dce-e5fe-4f21-af49-b2f286ad430b",
     "filename": "103.mp4",
     "hook": "What if the Truth in Fullmetal Alchemist isn't actually a god at all?",
@@ -2356,9 +2356,11 @@
       "#EdwardElric",
       "#AnimeEdits"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1yydieJhpX3BmxqgYgzU_XiNOpBUI2tcs"
+    "instagram_code": "DhFKN3ZMiUb",
+    "instagram_media_id": "4054691972813825307_14623944338",
+    "gdrive_file_id": "1yydieJhpX3BmxqgYgzU_XiNOpBUI2tcs",
+    "published_at_utc": "2026-12-18T06:56:39.885377+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhFKN3ZMiUb/"
   },
   {
     "slot_id": 104,
