@@ -2320,7 +2320,7 @@
     "slot_id": 102,
     "scheduled_slot_utc": "2026-12-18T01:30:00Z",
     "scheduled_slot_local": "2026-12-18 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "63e63d3a-400a-481a-abae-75c0f9a36d14",
     "filename": "102.mp4",
     "hook": "Everyone calls Ging Freecss a terrible dad, but what if abandoning Gon was actually the master plan all along?",
@@ -2333,9 +2333,11 @@
       "#AnimeTheory",
       "#HxH"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1KHGqB3wbl7T9fsz_PCi1HhYm0s8HozNC"
+    "instagram_code": "DhE6kw4sEH5",
+    "instagram_media_id": "4054623177629778425_14623944338",
+    "gdrive_file_id": "1KHGqB3wbl7T9fsz_PCi1HhYm0s8HozNC",
+    "published_at_utc": "2026-12-18T04:40:20.843080+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhE6kw4sEH5/"
   },
   {
     "slot_id": 103,
