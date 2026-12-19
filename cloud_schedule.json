@@ -2435,7 +2435,7 @@
     "slot_id": 107,
     "scheduled_slot_utc": "2026-12-19T09:15:00Z",
     "scheduled_slot_local": "2026-12-19 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "c28c144b-f862-4c9a-986c-68401a764f20",
     "filename": "107.mp4",
     "hook": "What if Spike Spiegel was actually dead the entire time you watched Cowboy Bebop?",
@@ -2448,9 +2448,11 @@
       "#AnimeEdits",
       "#AnimeReels"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1RniL9EFB4Gc4PczjjtJyLcLaIKf3QDqB"
+    "instagram_code": "DhIRAAUsweH",
+    "instagram_media_id": "4055566231585097607_14623944338",
+    "gdrive_file_id": "1RniL9EFB4Gc4PczjjtJyLcLaIKf3QDqB",
+    "published_at_utc": "2026-12-19T11:54:03.235422+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhIRAAUsweH/"
   },
   {
     "slot_id": 108,
