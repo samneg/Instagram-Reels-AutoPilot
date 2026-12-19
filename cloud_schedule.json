@@ -2389,7 +2389,7 @@
     "slot_id": 105,
     "scheduled_slot_utc": "2026-12-19T01:30:00Z",
     "scheduled_slot_local": "2026-12-19 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "af7aba59-bf0e-4bd9-be49-cb78c2ddfd7b",
     "filename": "105.mp4",
     "hook": "Madoka saved the universe, but Homura was left behind to suffer in silence.",
@@ -2402,9 +2402,11 @@
       "#MadokaKaname",
       "#AnimeTheory"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1ZSJwNtHm43WdBj6CixqIyApSgyoP30VE"
+    "instagram_code": "DhHojuEMU5G",
+    "instagram_media_id": "4055388365975014982_14623944338",
+    "gdrive_file_id": "1ZSJwNtHm43WdBj6CixqIyApSgyoP30VE",
+    "published_at_utc": "2026-12-19T06:00:14.790211+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhHojuEMU5G/"
   },
   {
     "slot_id": 106,
