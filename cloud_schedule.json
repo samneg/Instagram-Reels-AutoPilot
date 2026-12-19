@@ -2412,7 +2412,7 @@
     "slot_id": 106,
     "scheduled_slot_utc": "2026-12-19T06:15:00Z",
     "scheduled_slot_local": "2026-12-19 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "63cb7006-0c1a-472a-adc5-1e93911b6758",
     "filename": "106.mp4",
     "hook": "What if Ash Ketchum has been in a coma the entire time?",
@@ -2425,9 +2425,11 @@
       "#AnimeTheory",
       "#AnimeReels"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "152GVQ-q9kS1ZwX3wihGFTzlK2NXLcyVK"
+    "instagram_code": "DhHtXZusfoR",
+    "instagram_media_id": "4055409509738347025_14623944338",
+    "gdrive_file_id": "152GVQ-q9kS1ZwX3wihGFTzlK2NXLcyVK",
+    "published_at_utc": "2026-12-19T06:42:42.342418+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhHtXZusfoR/"
   },
   {
     "slot_id": 107,
