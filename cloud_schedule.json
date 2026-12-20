@@ -2504,7 +2504,7 @@
     "slot_id": 110,
     "scheduled_slot_utc": "2026-12-20T09:15:00Z",
     "scheduled_slot_local": "2026-12-20 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "071f8664-b046-4350-97b0-dc6841e25588",
     "filename": "110.mp4",
     "hook": "What happens when the ultimate god-complex genius with a Death Note faces the mastermind behind the Black Knights?",
@@ -2517,9 +2517,11 @@
       "#LightYagami",
       "#LelouchViBritannia"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "196EHOa1_UVN98IdbCyxLJGt0_5QUNII9"
+    "instagram_code": "DhKtY09sUJJ",
+    "instagram_media_id": "4056254032630596169_14623944338",
+    "gdrive_file_id": "196EHOa1_UVN98IdbCyxLJGt0_5QUNII9",
+    "published_at_utc": "2026-12-20T10:40:34.843528+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhKtY09sUJJ/"
   },
   {
     "slot_id": 111,
