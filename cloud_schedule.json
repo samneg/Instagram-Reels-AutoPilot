@@ -2458,7 +2458,7 @@
     "slot_id": 108,
     "scheduled_slot_utc": "2026-12-20T01:30:00Z",
     "scheduled_slot_local": "2026-12-20 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "a01c94ed-5b0e-417a-aeae-4d1f613d0ac3",
     "filename": "108.mp4",
     "hook": "Can an unkillable vampire actually defeat the ultimate evolving king?",
@@ -2471,9 +2471,11 @@
       "#HunterXHunter",
       "#AnimeBattles"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1bNaucfCIK5mdUr3wLP40MXYCrIbre0cT"
+    "instagram_code": "DhKBn-tMRWj",
+    "instagram_media_id": "4056061559836841379_14623944338",
+    "gdrive_file_id": "1bNaucfCIK5mdUr3wLP40MXYCrIbre0cT",
+    "published_at_utc": "2026-12-20T04:17:44.908909+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhKBn-tMRWj/"
   },
   {
     "slot_id": 109,
