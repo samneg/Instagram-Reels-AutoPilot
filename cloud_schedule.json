@@ -2481,7 +2481,7 @@
     "slot_id": 109,
     "scheduled_slot_utc": "2026-12-20T06:15:00Z",
     "scheduled_slot_local": "2026-12-20 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "c3c0a876-d096-41a7-a70e-a32069de02db",
     "filename": "109.mp4",
     "hook": "Can Levi's surgical precision actually beat Killua's godspeed?",
@@ -2494,9 +2494,11 @@
       "#HunterXHunter",
       "#AnimeVs"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1kPEptrsb123TUp9RYOTFsRl481S_rk8Q"
+    "instagram_code": "DhKTHDXsXCB",
+    "instagram_media_id": "4056138461939331201_14623944338",
+    "gdrive_file_id": "1kPEptrsb123TUp9RYOTFsRl481S_rk8Q",
+    "published_at_utc": "2026-12-20T06:50:31.464059+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhKTHDXsXCB/"
   },
   {
     "slot_id": 110,
