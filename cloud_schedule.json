@@ -2527,7 +2527,7 @@
     "slot_id": 111,
     "scheduled_slot_utc": "2026-12-21T01:30:00Z",
     "scheduled_slot_local": "2026-12-21 07:00:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "851ceb03-ac79-4dbf-b8a9-fff3ae6c11b0",
     "filename": "111.mp4",
     "hook": "What happens when unstoppable physical perfection collides with infinite psychic overload?",
@@ -2540,9 +2540,11 @@
       "#ShigeoKageyama",
       "#AnimeBattles"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1AWwEKdANbfwJUPtOvxn3pC4mIIspSXKf"
+    "instagram_code": "DhMpwwkM_Ml",
+    "instagram_media_id": "4056801034942804773_14623944338",
+    "gdrive_file_id": "1AWwEKdANbfwJUPtOvxn3pC4mIIspSXKf",
+    "published_at_utc": "2026-12-21T04:46:58.675978+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhMpwwkM_Ml/"
   },
   {
     "slot_id": 112,
