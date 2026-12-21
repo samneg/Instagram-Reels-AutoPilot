@@ -2550,7 +2550,7 @@
     "slot_id": 112,
     "scheduled_slot_utc": "2026-12-21T06:15:00Z",
     "scheduled_slot_local": "2026-12-21 11:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "2730b5b3-aa26-4a5f-85de-f39f4fc8cd1e",
     "filename": "112.mp4",
     "hook": "Can Roronoa Zoro's raw strength actually beat Kenshin Himura's unstoppable speed?",
@@ -2563,9 +2563,11 @@
       "#RurouniKenshin",
       "#OnePiece"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1eghYJVKpUZ5dNQ8YdYkLVckupYhUCFNT"
+    "instagram_code": "DhM9NhZs-Il",
+    "instagram_media_id": "4056886574409048613_14623944338",
+    "gdrive_file_id": "1eghYJVKpUZ5dNQ8YdYkLVckupYhUCFNT",
+    "published_at_utc": "2026-12-21T07:36:54.438630+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhM9NhZs-Il/"
   },
   {
     "slot_id": 113,
