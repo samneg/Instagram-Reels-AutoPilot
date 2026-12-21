@@ -2573,7 +2573,7 @@
     "slot_id": 113,
     "scheduled_slot_utc": "2026-12-21T09:15:00Z",
     "scheduled_slot_local": "2026-12-21 14:45:00",
-    "status": "Pending",
+    "status": "Published",
     "video_id": "6b5188be-54a4-4dfb-bdc5-9c504516abb3",
     "filename": "113.mp4",
     "hook": "Can Roy Mustang's precision beat Endeavor's raw hellfire in a death match?",
@@ -2586,9 +2586,11 @@
       "#MyHeroAcademia",
       "#BHA"
     ],
-    "instagram_code": "",
-    "instagram_media_id": "",
-    "gdrive_file_id": "1h-OrJ6mHUgL4qLxKWz4t5d57TLoQtc4a"
+    "instagram_code": "DhNgrFyMOQF",
+    "instagram_media_id": "4057042537967313925_14623944338",
+    "gdrive_file_id": "1h-OrJ6mHUgL4qLxKWz4t5d57TLoQtc4a",
+    "published_at_utc": "2026-12-21T12:47:16.758096+00:00",
+    "reel_url": "https://www.instagram.com/reel/DhNgrFyMOQF/"
   },
   {
     "slot_id": 114,
